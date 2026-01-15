@@ -1,0 +1,1 @@
+# discord-mcp---bot-oauth2-support
